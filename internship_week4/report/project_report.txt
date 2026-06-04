@@ -1,0 +1,44 @@
+
+=========================================
+E-COMMERCE SALES ANALYSIS REPORT
+=========================================
+
+TOTAL SALES
+-----------
+₹12,365,048.00
+
+AVERAGE SALES
+-------------
+₹123,650.48
+
+TOP PERFORMING PRODUCT
+----------------------
+Laptop
+
+Revenue Generated:
+₹3,889,210.00
+
+HIGHEST SALES DAY
+-----------------
+2024-01-16
+
+Sales Amount:
+₹373,932.00
+
+KEY INSIGHTS
+------------
+1. Laptop generated the highest revenue.
+2. Total revenue generated was ₹12,365,048.00.
+3. Average sales per transaction were ₹123,650.48.
+4. The highest sales were recorded on 2024-01-16.
+5. Regional distribution helps identify strong markets.
+6. Visualizations provide a clear overview of business performance.
+
+FILES GENERATED
+---------------
+1. sales_by_product.png
+2. daily_sales_trend.png
+3. region_distribution.png
+4. project_report.txt
+
+Project Completed Successfully.
